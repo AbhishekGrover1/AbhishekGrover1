@@ -14,7 +14,7 @@
 - 👋 I’m Abhishek Grover, currently pursuing a Bachelors of Computer Applications & Student at [***Amity University Online***](https://amityonline.com/).
 - 👨‍💻 A Visionary Ai/Ml Engineer based in  New Delhi. ***Python, End-to-End Machine Learning,(FastAPI)***.
 - 🌱 I’m focused on architecting ***Scalable ML Infrastructure & Predictive Intelligence Systems*** utilizing FastAPI, ZenML, and Render, utilizing LangChain, LangGraph .
-- 📚 I’m currently advancing my expertise in ***Prompt Engineering, MLOps***, and state-of-the-art ***Large Language Models***.
+- 📚 I’m currently advancing my expertise in ***Prompt Engineering, MLOps, Model Context Protocol,Fine-Tuning (LoRA/DPO)***, and state-of-the-art ***Large Language Models***.
 - 👷 I am looking to collaborate on elite ***AI/ML Initiatives & Open-Source Innovations***.
 - 👉 You can view my [***Google Skills Profile***](https://www.skills.google/public_profiles/fe1558e1-04d9-4830-8aac-aba3e0bae29c) or connect with me on [***LinkedIn***](https://www.linkedin.com/in/abhishek-grover07/).
 - 🔊 **currently open to new opportunities related to AI/ML Engineering. If there is a suitable role, please feel free to send an email. I will respond at my earliest convenience.**
